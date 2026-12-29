@@ -6,7 +6,7 @@
 
 Студия для создания вертикальных видео из стримов и длинных записей.
 
-[**Открыть веб-студию**](https://xikosikclip.cv/) · [Telegram](https://t.me/by_autoclipper) · [Релизы](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
+[**Открыть веб-студию**](https://xikosikclip.cv/) · [Telegram](https://t.me/by_autoclipper) · [Файлы](https://github.com/artemkasosatel/Xikosik-Clip-Releases)
 
 </div>
 
@@ -20,7 +20,7 @@
 | Windows | `.exe` | Подготовка официального выпуска |
 | Android | `.apk` | Подготовка официального выпуска |
 
-Установщики появятся в разделе [**Releases**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases) после завершения подготовки к распространению. Сейчас публичных файлов для скачивания нет.
+Официальные установщики будут размещены прямо в корне этого репозитория рядом с README после завершения подготовки к распространению. Сейчас публичных файлов для скачивания нет.
 
 ## Что умеет Xikosik Clip
 
