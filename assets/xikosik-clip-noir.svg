@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Xikosik Clip 1.0 — Noir Studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0C"/>
+      <stop offset="55%" stop-color="#111216"/>
+      <stop offset="100%" stop-color="#181A20"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#9A9DA6" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090A0C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22242A"/>
+      <stop offset="100%" stop-color="#121317"/>
+    </linearGradient>
+    <linearGradient id="barHi" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#A8ABB4"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F2127"/>
+      <stop offset="100%" stop-color="#17181D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Noir canvas -->
+  <rect width="1280" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="418" rx="21" fill="none" stroke="#282A31" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#1E2026" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="84" x2="1280" y2="84"/>
+    <line x1="0" y1="336" x2="1280" y2="336"/>
+    <line x1="740" y1="0" x2="740" y2="420"/>
+  </g>
+
+  <!-- Left typography block -->
+  <g transform="translate(72, 72)">
+    <!-- Noir Edition pill -->
+    <rect x="0" y="0" width="218" height="32" rx="16" fill="url(#pill)" stroke="#33363F" stroke-width="1"/>
+    <circle cx="18" cy="16" r="4" fill="#F2F3F5"/>
+    <text x="32" y="21" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#D5D7DD">NOIR EDITION · V1.0</text>
+
+    <!-- Main title -->
+    <text x="0" y="112" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.8" fill="#F7F8FA">Xikosik Clip</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="158" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="23" font-weight="500" fill="#A6A9B2">Из стрима в готовый вертикальный клип 9:16.</text>
+    <text x="0" y="190" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="23" font-weight="500" fill="#7D8089">Windows Launcher · Android APK · Веб-студия.</text>
+
+    <!-- Feature chips -->
+    <g transform="translate(0, 228)" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="128" height="34" rx="9" fill="#17191E" stroke="#2D3038"/>
+      <text x="64" y="21.5" text-anchor="middle" fill="#E3E5EA">1080p · 60 FPS</text>
+
+      <rect x="140" y="0" width="134" height="34" rx="9" fill="#17191E" stroke="#2D3038"/>
+      <text x="207" y="21.5" text-anchor="middle" fill="#E3E5EA">Полный ИИ</text>
+
+      <rect x="286" y="0" width="152" height="34" rx="9" fill="#17191E" stroke="#2D3038"/>
+      <text x="362" y="21.5" text-anchor="middle" fill="#E3E5EA">Автообновления</text>
+
+      <rect x="450" y="0" width="144" height="34" rx="9" fill="#17191E" stroke="#2D3038"/>
+      <text x="522" y="21.5" text-anchor="middle" fill="#E3E5EA">FFmpeg в 1 клик</text>
+    </g>
+  </g>
+
+  <!-- Right Noir Studio Visual (Waveform + 9:16 Vertical Crop Frame) -->
+  <g transform="translate(778, 56)">
+    <!-- Timeline baseline -->
+    <line x1="0" y1="154" x2="430" y2="154" stroke="#2A2C34" stroke-width="1.5"/>
+
+    <!-- Monochrome audio waveform bars -->
+    <g fill="#42454E">
+      <rect x="10" y="138" width="5" height="32" rx="2.5"/>
+      <rect x="22" y="124" width="5" height="60" rx="2.5"/>
+      <rect x="34" y="132" width="5" height="44" rx="2.5"/>
+      <rect x="46" y="112" width="5" height="84" rx="2.5"/>
+      <rect x="58" y="128" width="5" height="52" rx="2.5"/>
+      <rect x="70" y="118" width="5" height="72" rx="2.5"/>
+      <rect x="82" y="135" width="5" height="38" rx="2.5"/>
+      <rect x="94" y="106" width="5" height="96" rx="2.5"/>
+      <rect x="106" y="122" width="5" height="64" rx="2.5"/>
+      <rect x="118" y="132" width="5" height="44" rx="2.5"/>
+      <rect x="308" y="126" width="5" height="56" rx="2.5"/>
+      <rect x="320" y="112" width="5" height="84" rx="2.5"/>
+      <rect x="332" y="124" width="5" height="60" rx="2.5"/>
+      <rect x="344" y="136" width="5" height="36" rx="2.5"/>
+      <rect x="356" y="118" width="5" height="72" rx="2.5"/>
+      <rect x="368" y="130" width="5" height="48" rx="2.5"/>
+      <rect x="380" y="140" width="5" height="28" rx="2.5"/>
+      <rect x="392" y="128" width="5" height="52" rx="2.5"/>
+      <rect x="404" y="138" width="5" height="32" rx="2.5"/>
+      <rect x="416" y="144" width="5" height="20" rx="2.5"/>
+    </g>
+
+    <!-- Vertical 9:16 Clip Frame -->
+    <rect x="142" y="24" width="146" height="260" rx="18" fill="url(#frameGrad)" stroke="#E8EAEE" stroke-width="2"/>
+    <rect x="150" y="32" width="130" height="244" rx="12" fill="#0E0F12" stroke="#2B2E36" stroke-width="1"/>
+
+    <!-- Active waveform inside 9:16 frame -->
+    <g fill="url(#barHi)">
+      <rect x="166" y="126" width="5" height="56" rx="2.5" opacity="0.75"/>
+      <rect x="178" y="102" width="5" height="104" rx="2.5" opacity="0.9"/>
+      <rect x="190" y="114" width="5" height="80" rx="2.5"/>
+      <rect x="202" y="88" width="5" height="132" rx="2.5"/>
+      <rect x="214" y="108" width="5" height="92" rx="2.5"/>
+      <rect x="226" y="96" width="5" height="116" rx="2.5"/>
+      <rect x="238" y="120" width="5" height="68" rx="2.5" opacity="0.9"/>
+      <rect x="250" y="132" width="5" height="44" rx="2.5" opacity="0.75"/>
+    </g>
+
+    <!-- Playhead & center play glyph -->
+    <polygon points="208,6 222,6 215,15" fill="#F5F6F8"/>
+    <line x1="215" y1="14" x2="215" y2="296" stroke="#F5F6F8" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.55"/>
+    <circle cx="215" cy="154" r="24" fill="#0C0D10" fill-opacity="0.88" stroke="#F5F6F8" stroke-width="1.8"/>
+    <polygon points="209,144 209,164 226,154" fill="#F5F6F8"/>
+
+    <!-- Corner crop brackets -->
+    <g stroke="#8E929C" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <path d="M128,40 V24 H144"/>
+      <path d="M302,40 V24 H286"/>
+      <path d="M128,268 V284 H144"/>
+      <path d="M302,268 V284 H286"/>
+    </g>
+
+    <!-- Bottom frame caption -->
+    <text x="215" y="261" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#9A9DA6">9:16 · 60 FPS</text>
+  </g>
+</svg>

@@ -1,51 +1,79 @@
 <p align="center">
-  <a href="https://xikosikclip.cv/"><img src="./assets/xikosik-clip-1.svg" width="100%" alt="Xikosik Clip 1.0 — из стрима в вертикальный клип"></a>
+  <a href="https://xikosikclip.cv/">
+    <img src="./assets/xikosik-clip-noir.svg" width="100%" alt="Xikosik Clip 1.0 — Noir Studio">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://xikosikclip.cv/"><strong>Открыть студию →</strong></a> &nbsp;·&nbsp; <a href="https://xikosikclip.cv/#examples">Примеры</a> &nbsp;·&nbsp; <a href="https://t.me/AutoclipperFree_bot">Telegram</a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe"><img src="./assets/btn-windows.svg" height="54" alt="Скачать для Windows (.EXE)"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code28.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
+  &nbsp;&nbsp;
+  <a href="https://xikosikclip.cv/"><img src="./assets/btn-web.svg" height="54" alt="Открыть веб-студию"></a>
 </p>
 
-## Первый клип
+<p align="center">
+  <sub>Нажмите на кнопку выше — загрузка начнётся сразу. Лаунчер Windows также доступен напрямую в корне этого репозитория: <a href="./Xikosik-Clip-Launcher.exe"><code>Xikosik-Clip-Launcher.exe</code></a>.</sub>
+</p>
 
-1. **Выберите запись.** Откройте [Xikosik Clip](https://xikosikclip.cv/), загрузите своё видео или вставьте ссылку на разрешённый источник.
-2. **Найдите момент.** Нажмите «Нарезать». Проверьте начало и конец фрагмента, поправьте кадр и субтитры.
-3. **Сохраните MP4.** Посмотрите клип со звуком и скачайте готовый файл до закрытия вкладки.
+---
 
-### Как будет выглядеть клип
+## Быстрая установка
 
-[Сравнить пять раскладок на видео →](https://xikosikclip.cv/#examples)
+| Платформа | Файл | Что делает |
+| :--- | :--- | :--- |
+| **Windows x64** | [**Xikosik-Clip-Launcher.exe**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe) | Автоматически скачивает студию `1.0`, проверяет SHA-256, устанавливает FFmpeg по галочке и присылает уведомления о новых обновлениях прямо в лаунчер. |
+| **Android** | [**Xikosik-Clip-Android-v1.0-code28.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code28.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
+| **Браузер** | [**xikosikclip.cv**](https://xikosikclip.cv/) | Веб-версия без установки и без рекламы. |
 
-Для разговора подойдёт крупный план. Для стрима можно оставить вебку над игрой или добавить залипалку. Если важен весь исходный кадр, выберите размытый или чёрный фон.
+---
 
-## Версии и установка
+## Что нового в версии 1.0 · Noir
 
-| Платформа | Как открыть |
-| :--- | :--- |
-| **Веб** | [Войти в студию](https://xikosikclip.cv/) · работает в браузере |
-| **Windows** | Лаунчер 1.0 для x64 проходит проверку |
-| **Android** | Приложение 1.0 проходит проверку |
+- **Монохромный стиль Noir** — единый тёмно-серый интерфейс без визуального шума на Windows, Android и в лаунчере.
+- **Полноэкранный режим (`F11`) и единое окно** — залипалки, монтаж и настройки открываются внутри студии с общим боковым меню.
+- **1080p · 60 FPS** — возвращена оригинальная физика сцен «Шарики с флагами» и `Orbit Arcs Spawn` с повышенным битрейтом и частотой кадров.
+- **50 каналов YouTube** — ровная сетка с реальными аватарками каждого канала.
+- **Режим «Полный ИИ»** — автоматический поиск хайлайтов, субтитры и восстановление прерванного рендера.
+- **Сеть и прокси (Windows)** — распознавание `Happ`, `Zapret`, `Incy` и встроенные настройки прокси.
+- **Обновления без браузера** — при выходе новой версии лаунчер Windows и Android-приложение сами покажут уведомление и обновятся с сохранением всех проектов.
 
-Сейчас доступна веб-студия. Публичных установщиков для Windows и Android пока нет. После проверки файлы и их контрольные суммы появятся в [разделе выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases).
+---
 
 <details>
-<summary><strong>Обновления Windows</strong></summary>
+<summary><strong>FFmpeg и FFprobe (автоустановка в лаунчере)</strong></summary>
 
-После выпуска откройте лаунчер и нажмите **Обновить** (`Update`). Загрузку можно поставить на паузу и продолжить в том же окне. Лаунчер проверит пакет и спросит разрешение на установку. Сохраните открытые проекты, закройте студию и подтвердите обновление.
-
-Публичный канал обновлений пока отключён.
+Для нарезки видео, рендера клипов и генерации субтитров на Windows требуются `FFmpeg` и `FFprobe`.  
+Если их нет на вашем ПК, при установке в лаунчере появится предупреждение с галочкой **«Скачать и установить FFmpeg и FFprobe»** — оставьте её включённой, и лаунчер сам скачает и настроит всё автоматически. Установить FFmpeg можно и позже в 1 клик через **Настройки** лаунчера.
 
 </details>
 
 <details>
-<summary><strong>Если клип не сохранился</strong></summary>
+<summary><strong>Если Windows SmartScreen показал предупреждение</strong></summary>
 
-Оставьте вкладку открытой. Проверьте свободное место и разрешение браузера на скачивание. Если экспорт завершён, попробуйте скачать файл ещё раз. Если ошибка повторится, отправьте в [поддержку](https://t.me/APTEM_APTEM) текст ошибки, название браузера и модель устройства. Скройте личные данные на скриншоте.
+Сборка `1.0` распространяется без платного сертификата издателя Windows, поэтому SmartScreen может показать стандартное окно защиты при первом запуске `Xikosik-Clip-Launcher.exe`. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Контрольные суммы всех файлов доступны в [`SHA256SUMS.txt`](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/SHA256SUMS.txt).
+
+</details>
+
+<details>
+<summary><strong>Если клип не сохранился или возникла ошибка</strong></summary>
+
+Проверьте свободное место на диске и наличие FFmpeg в настройках лаунчера. Если ошибка повторяется, напишите в [поддержку](https://t.me/APTEM_APTEM) с текстом ошибки и моделью устройства (скройте личные данные на скриншоте).
 
 </details>
 
 ---
 
 <p align="center">
-  <a href="https://t.me/by_autoclipper">Новости</a>　·　<a href="https://t.me/APTEM_APTEM">Поддержка</a>　·　<a href="https://xikosikclip.cv/documents">Документы</a>　·　<a href="https://xikosikclip.cv/terms">Условия</a>　·　<a href="https://xikosikclip.cv/privacy">Конфиденциальность</a>
+  <a href="https://xikosikclip.cv/">Студия</a> ·
+  <a href="https://xikosikclip.cv/#examples">Примеры</a> ·
+  <a href="https://t.me/by_autoclipper">Новости</a> ·
+  <a href="https://t.me/AutoclipperFree_bot">Telegram-бот</a> ·
+  <a href="https://t.me/APTEM_APTEM">Поддержка</a>
+</p>
+
+<p align="center">
+  <a href="https://xikosikclip.cv/documents">Документы</a> ·
+  <a href="https://xikosikclip.cv/terms">Условия</a> ·
+  <a href="https://xikosikclip.cv/privacy">Конфиденциальность</a>
 </p>
