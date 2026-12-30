@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe"><img src="./assets/btn-windows.svg" height="54" alt="Скачать для Windows (.EXE)"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code28.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code30.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
   &nbsp;&nbsp;
   <a href="https://xikosikclip.cv/"><img src="./assets/btn-web.svg" height="54" alt="Открыть веб-студию"></a>
 </p>
@@ -23,12 +23,14 @@
 | Платформа | Файл | Что делает |
 | :--- | :--- | :--- |
 | **Windows x64** | [**Xikosik-Clip-Launcher.exe**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe) | Автоматически скачивает студию `1.0`, проверяет SHA-256, устанавливает FFmpeg по галочке и присылает уведомления о новых обновлениях прямо в лаунчер. |
-| **Android** | [**Xikosik-Clip-Android-v1.0-code28.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code28.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
+| **Android** | [**Xikosik-Clip-Android-v1.0-code30.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code30.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
 | **Браузер** | [**xikosikclip.cv**](https://xikosikclip.cv/) | Веб-версия без установки и без рекламы. |
 
 ---
 
 ## Что нового в версии 1.0 · Noir
+
+**Windows 49 · Android 30** — [скачать установщик Windows](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Setup.exe) · [история выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
 
 - **[Баннеры в веб-студии](https://xikosikclip.cv/app)** — выберите один из десяти роликов и посмотрите условия выплаты рядом с видео. На телефоне условия открываются под плеером. Ставки справочные, актуальную сумму уточняйте у партнёра.
 
@@ -38,7 +40,7 @@
 - **50 каналов YouTube** — ровная сетка с реальными аватарками каждого канала.
 - **Режим «Полный ИИ»** — автоматический поиск хайлайтов, субтитры и восстановление прерванного рендера.
 - **Сеть и прокси (Windows)** — распознавание `Happ`, `Zapret`, `Incy` и встроенные настройки прокси.
-- **Обновления без браузера** — при выходе новой версии лаунчер Windows и Android-приложение сами покажут уведомление и обновятся с сохранением всех проектов.
+- **Проверка обновлений** — лаунчер сверяет подпись манифеста и контрольные суммы установщика. На Android проверку обновлений можно включить в настройках.
 
 ---
 
@@ -53,7 +55,7 @@
 <details>
 <summary><strong>Если Windows SmartScreen показал предупреждение</strong></summary>
 
-Сборка `1.0` распространяется без платного сертификата издателя Windows, поэтому SmartScreen может показать стандартное окно защиты при первом запуске `Xikosik-Clip-Launcher.exe`. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Контрольные суммы всех файлов доступны в [`SHA256SUMS.txt`](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/SHA256SUMS.txt).
+Файлы Windows не подписаны Authenticode. SmartScreen может показать предупреждение. Перед запуском проверьте источник загрузки и [контрольные суммы SHA-256](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/SHA256SUMS.txt). Если суммы не совпадают, не запускайте файл.
 
 </details>
 
