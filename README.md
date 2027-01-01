@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe"><img src="./assets/btn-windows.svg" height="54" alt="Скачать для Windows (.EXE)"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code32.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code33.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
   &nbsp;&nbsp;
   <a href="https://xikosikclip.cv/"><img src="./assets/btn-web.svg" height="54" alt="Открыть веб-студию"></a>
 </p>
@@ -18,11 +18,12 @@
 
 ---
 
-## Что изменилось в сборках 51 и 32
+## Что изменилось в сборках 52 и 33
 
-- В «ИИ-аналитике» появился поиск по 673 модулям версии 107.1. В редактор включены авторские правила и справочные выдержки Google Developers по статистике и оценке данных ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), ссылки на оригиналы приведены у фрагментов).
-- В веб-редакторе войдите в свой аккаунт. Откройте «Профиль · синхронизация и перенос», получите список, затем сохраните сводку. На другом устройстве откройте список и выберите «Загрузить». Для локальных Windows и Android предусмотрен обмен файлом сводки. Обучение включается отдельно.
-- Повторная расшифровка одинакового звука в открытом проекте использует кэш в памяти. Улучшено объединение коротких фрагментов одного голоса. При одновременной речи возможны пропуски и неверная атрибуция слов.
+- В «ИИ-аналитике» доступны 268 авторских модулей версии 108.1 с поиском по разделам. В тексте правил и примеров 131 271 символ.
+- В Web для импорта статистики нужен доступ к своему аккаунту через OAuth. TikTok и Instagram требуют дополнительной настройки на сервере и разрешений платформ.
+- Чтобы перенести несколько сводок между Web, Windows и Android, откройте «Профиль · синхронизация и перенос» → «Синхронизация через общий документ». Сохраните JSON в личную облачную папку, на другом устройстве выберите последнюю копию и подтвердите объединение. Локальные редакторы не отправляют данные автоматически. В Web также доступно хранение сводок в аккаунте.
+- Уточнены границы цветных реплик и объединение фрагментов одного голоса. При перебиваниях проверяйте текст и цвет вручную. Повторное распознавание в открытом проекте использует кэш.
 
 ## Речь и баннеры
 
@@ -37,14 +38,14 @@ Windows поставляется без Authenticode. Лаунчер прове�
 | Платформа | Файл | Что делает |
 | :--- | :--- | :--- |
 | **Windows x64** | [**Xikosik-Clip-Launcher.exe**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe) | Автоматически скачивает студию `1.0`, проверяет SHA-256, устанавливает FFmpeg по галочке и присылает уведомления о новых обновлениях прямо в лаунчер. |
-| **Android** | [**Xikosik-Clip-Android-v1.0-code32.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code32.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
+| **Android** | [**Xikosik-Clip-Android-v1.0-code33.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code33.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
 | **Браузер** | [**xikosikclip.cv**](https://xikosikclip.cv/) | Веб-версия без установки и без рекламы. |
 
 ---
 
 ## Что нового в версии 1.0 · Noir
 
-**Windows 51 · Android 32** — [скачать установщик Windows](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Setup.exe) · [история выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
+**Windows 52 · Android 33** — [скачать установщик Windows](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Setup.exe) · [история выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
 
 - **[Баннеры в веб-студии](https://xikosikclip.cv/app)** — выберите один из десяти роликов и посмотрите условия выплаты рядом с видео. На телефоне условия открываются под плеером. Ставки справочные, актуальную сумму уточняйте у партнёра.
 
