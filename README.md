@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe"><img src="./assets/btn-windows.svg" height="54" alt="Скачать для Windows (.EXE)"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code30.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
+  <a href="https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code31.apk"><img src="./assets/btn-android.svg" height="54" alt="Скачать для Android (.APK)"></a>
   &nbsp;&nbsp;
   <a href="https://xikosikclip.cv/"><img src="./assets/btn-web.svg" height="54" alt="Открыть веб-студию"></a>
 </p>
@@ -18,19 +18,27 @@
 
 ---
 
+## Что изменилось в сборках 50 и 31
+
+- Для локальных субтитров доступен многоязычный Whisper Medium. При первой загрузке в браузере модели нужно около 539 МБ. На ПК и Android она входит в сборку. На слабом устройстве выберите более лёгкую модель.
+- «Цвет по говорящим» помогает различать реплики. При перебиваниях перепроверьте слова, имена и границы фраз на слух.
+- Для баннера Yoyo скачайте оригинал в [боте](https://t.me/yoyo_tiktok_bot) и выберите файл в разделе «Баннеры». Перед публикацией проверьте правила площадки и возрастные ограничения.
+
+Windows поставляется без Authenticode. Лаунчер проверяет подпись манифеста. У APK проверены подписи v2 и v3. Испытания новой сборки на физическом телефоне ещё не проводились.
+
 ## Быстрая установка
 
 | Платформа | Файл | Что делает |
 | :--- | :--- | :--- |
 | **Windows x64** | [**Xikosik-Clip-Launcher.exe**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Launcher.exe) | Автоматически скачивает студию `1.0`, проверяет SHA-256, устанавливает FFmpeg по галочке и присылает уведомления о новых обновлениях прямо в лаунчер. |
-| **Android** | [**Xikosik-Clip-Android-v1.0-code30.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code30.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
+| **Android** | [**Xikosik-Clip-Android-v1.0-code31.apk**](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Android-v1.0-code31.apk) | Полная мобильная студия `1.0` (Android 7.0+). Проверка и загрузка обновлений встроены внутри приложения. |
 | **Браузер** | [**xikosikclip.cv**](https://xikosikclip.cv/) | Веб-версия без установки и без рекламы. |
 
 ---
 
 ## Что нового в версии 1.0 · Noir
 
-**Windows 49 · Android 30** — [скачать установщик Windows](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Setup.exe) · [история выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
+**Windows 50 · Android 31** — [скачать установщик Windows](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases/latest/download/Xikosik-Clip-Setup.exe) · [история выпусков](https://github.com/artemkasosatel/Xikosik-Clip-Releases/releases)
 
 - **[Баннеры в веб-студии](https://xikosikclip.cv/app)** — выберите один из десяти роликов и посмотрите условия выплаты рядом с видео. На телефоне условия открываются под плеером. Ставки справочные, актуальную сумму уточняйте у партнёра.
 
